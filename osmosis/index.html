@@ -6,6 +6,14 @@
 <meta name="theme-color" content="#2F4A31">
 <title>Osmosis by Foundational Trading Academy</title>
 <meta name="description" content="Osmosis is the live-learning membership from Foundational Trading Academy — weekly market calls, live Q&A, real trades with the reasoning, and a real community. Learn to read the markets by being in the room.">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVWLDWR34J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XVWLDWR34J');
+    </script>
 <!-- system fonts, matching the FTA landing page -->
 <style>
   :root{
@@ -388,5 +396,14 @@
   </div>
 </footer>
 
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('a[href*="foundationaltrading.mn.co/plans/1996612"]').forEach(function(link) {
+      link.addEventListener('click', function() {
+        gtag('event', 'join_osmosis_click', { event_category: 'funnel', event_label: 'osmosis_page' });
+      });
+    });
+  });
+</script>
 </body>
 </html>
